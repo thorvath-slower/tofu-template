@@ -1,4 +1,4 @@
-# Maintenance register — tofu-template
+# Maintenance register — terraform-template
 
 **Purpose.** A complete inventory of what in this repo is kept current automatically
 (SSOT version files + Renovate) versus what a human must maintain by hand, with the

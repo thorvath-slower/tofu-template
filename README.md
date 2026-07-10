@@ -1,15 +1,11 @@
-# tofu-template
-
-> **This template is Terraform-based.** The `tofu-` name is legacy (from the brief OpenTofu
-> period) and is kept for now so existing `--template` references don't break; it may be
-> renamed to `terraform-template` later.
+# terraform-template
 
 A starter template for **Terraform** infrastructure on the CZ ID platform — the **fogg replacement**. Copy this layout to stand up a new IaC repo (or a new set of stacks) that already follows our conventions: version SSOT, per-account/per-env layout, shared remote state, and a CI validate gate.
 
 > No fogg. Native Terraform (registry `registry.terraform.io`).
 
 ## How to use this
-1. **Generate from the template:** click "Use this template" on GitHub (this repo is a template repo), or `gh repo create thorvath-slower/<your-repo> --template thorvath-slower/tofu-template`.
+1. **Generate from the template:** click "Use this template" on GitHub (this repo is a template repo), or `gh repo create thorvath-slower/<your-repo> --template thorvath-slower/terraform-template`.
 2. Pick your Terraform version in **`.terraform-version`** (currently `1.15.7`). CI reads this file — never hardcode the version anywhere else.
 3. Wire each stack's backend (see [State](#state)).
 4. Add your stacks under `envs/<env>/<component>/` and list each in the `validate.yml` matrix.
